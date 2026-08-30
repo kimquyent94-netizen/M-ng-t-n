@@ -1,0 +1,164 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-gothic: 'Cinzel Decorative', 'Noto Serif SC', serif;
+    --font-serif: 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', sans-serif;
+    --color-noir-bg: #050505;
+    --color-crimson: #cc0000;
+    --color-crimson-glow: rgba(204, 0, 0, 0.7);
+    --color-card-bg: #0d070a;
+    --border-crimson: rgba(204, 0, 0, 0.3);
+  }
+}
+
+.font-gothic {
+  font-family: var(--font-gothic);
+}
+
+.font-serif-dream {
+  font-family: var(--font-serif);
+}
+
+.font-chinese {
+  font-family: 'Noto Serif SC', 'Cormorant Garamond', serif;
+}
+
+/* Artistic Flair Text & Box Glows */
+.text-glow, .crimson-glow {
+  text-shadow: 0 0 10px rgba(204, 0, 0, 0.7), 0 0 22px rgba(204, 0, 0, 0.4), 0 0 45px rgba(153, 0, 0, 0.25);
+}
+
+.text-glow-subtle {
+  text-shadow: 0 0 8px rgba(204, 0, 0, 0.45);
+}
+
+.border-crimson {
+  border-color: rgba(204, 0, 0, 0.35);
+}
+
+.border-crimson-strong {
+  border-color: rgba(204, 0, 0, 0.7);
+}
+
+.bg-dark-card {
+  background-color: #0d070a;
+  border: 1px solid rgba(204, 0, 0, 0.25);
+}
+
+.crimson-box-glow {
+  box-shadow: 0 0 20px -3px rgba(204, 0, 0, 0.25), inset 0 0 15px -8px rgba(204, 0, 0, 0.15);
+}
+
+.crimson-box-glow-strong {
+  box-shadow: 0 0 30px -4px rgba(204, 0, 0, 0.5), inset 0 0 25px -8px rgba(204, 0, 0, 0.3);
+}
+
+/* Artistic Flair Goose Banner Gradient */
+.goose-banner {
+  background: linear-gradient(135deg, #140508 0%, #1c080d 50%, #0d0305 100%);
+  border: 1px solid rgba(204, 0, 0, 0.4);
+  box-shadow: 0 0 35px rgba(204, 0, 0, 0.25);
+}
+
+/* Artistic Flair Scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+::-webkit-scrollbar-thumb {
+  background: #500707;
+  border-radius: 4px;
+  border: 1px solid rgba(204, 0, 0, 0.2);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #990000;
+  box-shadow: 0 0 8px rgba(204, 0, 0, 0.8);
+}
+
+/* Bling bling sparkle animations */
+@keyframes blingBling {
+  0%, 100% {
+    opacity: 0.25;
+    transform: scale(0.85) rotate(0deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.18) rotate(180deg);
+    filter: drop-shadow(0 0 8px #cc0000);
+  }
+}
+
+.animate-bling {
+  animation: blingBling 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Goose waddle animation */
+@keyframes gooseWaddle {
+  0% { transform: translateY(0) rotate(0deg); }
+  25% { transform: translateY(-4px) rotate(-3deg); }
+  50% { transform: translateY(0) rotate(0deg); }
+  75% { transform: translateY(-4px) rotate(3deg); }
+  100% { transform: translateY(0) rotate(0deg); }
+}
+
+.animate-goose-waddle {
+  animation: gooseWaddle 0.6s ease-in-out infinite;
+}
+
+/* Floating dream animation */
+@keyframes dreamFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.animate-float {
+  animation: dreamFloat 4s ease-in-out infinite;
+}
+
+/* Crimson pulse */
+@keyframes crimsonPulse {
+  0%, 100% {
+    opacity: 0.18;
+  }
+  50% {
+    opacity: 0.4;
+  }
+}
+
+.animate-crimson-pulse {
+  animation: crimsonPulse 4s ease-in-out infinite;
+}
+
+/* Rubber Stamp Stamping Impact Animation */
+@keyframes stampImpact {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(2.6) rotate(-25deg);
+    filter: blur(4px);
+  }
+  50% {
+    opacity: 0.95;
+    transform: translate(-50%, -50%) scale(0.92) rotate(3deg);
+    filter: blur(0px);
+  }
+  75% {
+    transform: translate(-50%, -50%) scale(1.05) rotate(-1deg);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1) rotate(0deg);
+  }
+}
+
+.animate-stamp-impact {
+  animation: stampImpact 0.55s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}

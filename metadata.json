@@ -1,0 +1,6 @@
+{
+  "name": "Mộng Tàn · 残梦",
+  "description": "Không gian lưu trữ Character, Open World, Dự án Roleplay và Thông tin Mộng Tàn (Residues of a Dream) với giao diện Dark & Crimson đặc trưng và hiệu ứng đàn ngỗng độc đáo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
